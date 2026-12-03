@@ -1,5 +1,9 @@
 =pod
 
+=head1 Archived
+
+I no longer maintain this distribution.
+
 =head1 NAME
 
 Dancer2::Plugin::RootURIFor - Mountpoint-agnostic uri builder for Dancer2
